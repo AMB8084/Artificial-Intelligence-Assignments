@@ -1,0 +1,174 @@
+# 🤖 AI Project – Image Classification with CNN (CIFAR‑10)
+
+## 📌 Overview
+
+This project is part of an Artificial Intelligence course and focuses on implementing and understanding **Convolutional Neural Networks (CNNs)** for image classification tasks.
+
+The project explores both the **theoretical foundations** of CNN architectures and their **practical implementation** using the CIFAR‑10 dataset in Google Colab.
+
+The project is divided into two main parts:
+
+1. **Understanding Core CNN Components**
+2. **Model Implementation, Training & Evaluation**
+
+---
+
+## 🎯 Objective
+
+Build and evaluate a **Convolutional Neural Network (CNN)** capable of classifying images from the CIFAR‑10 dataset into one of 10 object categories.
+
+---
+
+## 📊 Dataset Description
+
+The project uses the **CIFAR‑10 dataset**, a well-known benchmark dataset in computer vision.
+
+### 🖼️ Dataset Characteristics
+
+- 60,000 color images  
+- Image size: 32×32 pixels  
+- 10 object classes  
+- 50,000 training images  
+- 10,000 test images  
+
+### 🔑 Classes
+
+- ✈️ Airplane  
+- 🚗 Automobile  
+- 🐦 Bird  
+- 🐱 Cat  
+- 🦌 Deer  
+- 🐶 Dog  
+- 🐸 Frog  
+- 🐴 Horse  
+- 🚢 Ship  
+- 🚚 Truck  
+
+---
+
+## 🧹 Phase 1: Data Preparation & Preprocessing
+
+### 🔧 Steps Performed
+
+- Loading CIFAR‑10 dataset  
+- Normalizing pixel values (scaling to improve training stability)  
+- Splitting into training and test sets  
+- Reshaping data for CNN input format  
+- Converting labels into suitable encoded format  
+
+---
+
+## 🧠 Phase 2: CNN Model Development
+
+### 🏗️ Network Architecture
+
+The CNN model includes:
+
+### 🔹 1. Convolutional Layers
+
+- Feature extraction using learnable filters  
+- Detection of edges, textures, and high-level visual patterns  
+- Activation functions (e.g., ReLU)  
+
+---
+
+### 🔹 2. Pooling Layers
+
+- Downsampling feature maps  
+- Reducing spatial dimensions  
+- Controlling overfitting  
+- Improving computational efficiency  
+
+---
+
+### 🔹 3. Fully Connected Layers
+
+- Flattening feature maps  
+- Learning non-linear combinations of extracted features  
+- Final classification using Softmax activation  
+
+---
+
+## ⚙️ Training Configuration
+
+- Loss Function: Categorical Cross-Entropy  
+- Optimizer: (e.g., Adam / SGD)  
+- Evaluation Metric: Accuracy  
+- Batch Training  
+- Multiple training epochs  
+
+---
+
+## 📊 Model Evaluation
+
+The trained model is evaluated using:
+
+- ✅ Training Accuracy  
+- ✅ Test Accuracy  
+- ✅ Loss Curves  
+- ✅ Prediction Visualization  
+
+Performance is analyzed to detect:
+
+- Overfitting  
+- Underfitting  
+- Generalization capability  
+
+---
+
+## 🔍 Extended Concepts Covered
+
+In addition to classification, the project also introduces key computer vision topics:
+
+### 🎯 Object Detection
+
+- Identifying and localizing objects in images  
+- Difference between classification and detection  
+
+### 🧩 Image Segmentation
+
+- Pixel-level classification  
+- Understanding semantic segmentation concepts  
+
+---
+
+## 📈 Results & Analysis
+
+- Model performance on unseen test data  
+- Impact of convolution depth and pooling  
+- Effect of normalization on training stability  
+- Discussion of architectural improvements  
+
+---
+
+## 🔍 Key Learnings
+
+- Understanding how CNNs extract hierarchical image features  
+- Importance of convolution and pooling operations  
+- Role of activation functions in deep learning  
+- Handling image data in neural networks  
+- Evaluating deep learning models properly  
+
+---
+
+## 💡 Insights
+
+- CNNs significantly outperform traditional ML methods for image tasks  
+- Proper normalization improves convergence speed  
+- Deeper architectures can improve accuracy but increase computation  
+- Pooling helps reduce overfitting and model complexity  
+
+---
+
+## 📌 Notes
+
+- Implemented and executed in **Google Colab**  
+- Uses CIFAR‑10 benchmark dataset  
+- Results are reproducible  
+- Designed for educational and practical understanding of CNNs  
+
+---
+
+## 📄 License
+
+This project is for educational purposes.
